@@ -1,0 +1,383 @@
+/* =====================================
+   RESET GERAL
+===================================== */
+
+
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* =====================================
+   CORES E ESTILO DO SITE
+===================================== */
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdfaf6;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+
+header {
+    background-color: #145a32;
+    color: white;
+
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+
+    padding: 20px 40px;
+    border-bottom: 5px solid #b30000;
+}
+
+
+header h1 {
+    font-size: 28px;
+}
+
+
+/* =====================================
+   MENU DE NAVEGAÇÃO
+===================================== */
+
+
+nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+
+nav a:hover {
+    background-color: #b30000;
+}
+
+
+/* =====================================
+   CONTEÚDO PRINCIPAL
+===================================== */
+
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+
+h1, h2 {
+    color: #145a32;
+    margin-bottom: 20px;
+}
+
+
+section {
+    margin-bottom: 40px;
+}
+
+
+/* =====================================
+   PÁGINA INICIAL - HERO
+===================================== */
+
+
+.hero {
+    background-color: #145a32;
+    color: white;
+
+
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+
+.hero h2 {
+    color: #d4af37;
+    font-size: 32px;
+}
+
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   BOTÕES E LINKS DESTACADOS
+===================================== */
+
+
+.botao {
+    display: inline-block;
+
+
+    background-color: #b30000;
+    color: white;
+
+
+    padding: 12px 20px;
+    border-radius: 6px;
+
+
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.botao:hover {
+    background-color: #800000;
+    transform: scale(1.03);
+}
+
+
+/* =====================================
+   CARDS DE DESTAQUE
+===================================== */
+
+
+.destaques {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+.card {
+    background-color: white;
+
+
+    flex: 1 1 250px;
+    padding: 25px;
+
+
+    border-top: 5px solid #b30000;
+    border-radius: 8px;
+
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.card h3 {
+    color: #145a32;
+    margin-bottom: 10px;
+}
+
+
+/* =====================================
+   GALERIA DE IMAGENS
+===================================== */
+
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+.foto-card {
+    background-color: white;
+
+
+    flex: 1 1 280px;
+    max-width: 350px;
+
+
+    border-radius: 8px;
+    overflow: hidden;
+
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+.foto-card img {
+    width: 100%;
+    height: 220px;
+
+
+    object-fit: cover;
+    display: block;
+}
+
+
+.foto-card figcaption {
+    text-align: center;
+    padding: 15px;
+
+
+    color: #145a32;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   FORMULÁRIO DE CADASTRO
+===================================== */
+
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+
+    max-width: 450px;
+    margin: 0 auto;
+
+
+    background-color: white;
+    padding: 25px;
+
+
+    border-radius: 10px;
+    border-top: 5px solid #b30000;
+
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.formulario label {
+    font-weight: bold;
+    color: #145a32;
+}
+
+
+.formulario input {
+    width: 100%;
+    padding: 12px;
+
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+
+    font-size: 16px;
+}
+
+
+.formulario input:focus {
+    outline: none;
+    border-color: #145a32;
+}
+
+
+.formulario button {
+    margin-top: 10px;
+}
+
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+
+footer {
+    background-color: #145a32;
+    color: white;
+
+
+    text-align: center;
+    padding: 20px;
+
+
+    border-top: 5px solid #b30000;
+}
+
+
+/* =====================================
+   RESPONSIVIDADE PARA CELULARES
+===================================== */
+
+
+@media (max-width: 600px) {
+
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+        padding: 20px;
+    }
+
+
+    header h1 {
+        font-size: 24px;
+    }
+
+
+    nav {
+        justify-content: center;
+    }
+
+
+    main {
+        padding: 15px;
+    }
+
+
+    .hero {
+        padding: 25px;
+    }
+
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+
+    .destaques {
+        flex-direction: column;
+    }
+
+
+    .galeria {
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+    .foto-card {
+        width: 100%;
+    }
+
+
+    .formulario {
+        width: 100%;
+    }
+}
